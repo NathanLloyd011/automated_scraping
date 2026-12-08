@@ -64,6 +64,7 @@ def join_dataframes(df1: pd.DataFrame, df2: pd.DataFrame) -> pd.DataFrame:
 clean_dates(dataframe)
 get_market_consent(dataframe)
 convert_budgets(dataframe)
+standardise_city(dataframe)
 standardise_listing_ids(dataframe)
 format_phone(dataframe)
 clean_enquires = join_dataframes(dataframe, phone_dataframe)
