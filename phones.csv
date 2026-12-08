@@ -1,0 +1,21 @@
+listing_id,title,brand,model,storage_gb,condition,city,price,status
+PH-1001,Apple iPhone 13,Apple,iPhone 13,128,Good,Pretoria,7499,Available
+PH-1002,Samsung Galaxy S22,Samsung,Galaxy S22,256,Excellent,Johannesburg,8950,Available
+PH-1003,Xiaomi Redmi Note 12,Xiaomi,Redmi Note 12,128,Fair,Durban,2800,Sold
+PH-1004,Apple iPhone 12,Apple,iPhone 12,64,Good,Cape Town,,Available
+PH-1005,Huawei P30,Huawei,P30,128,Good,Pretoria,2999,Available
+PH-1006,Samsung Galaxy A54,Samsung,Galaxy A54,128,Excellent,Durban,5499,Available
+PH-1007,Apple iPhone 14 Pro,Apple,iPhone 14 Pro,256,Excellent,Johannesburg,15999,Sold
+PH-1008,Nokia G21,Nokia,G21,64,Fair,Pretoria,1199,Available
+PH-1009,Samsung Galaxy S21,Samsung,Galaxy S21,128,Good,Cape Town,5750,Available
+PH-1010,Apple iPhone 11,Apple,iPhone 11,128,Fair,Durban,4200,Available
+PH-1011,Xiaomi 13T,Xiaomi,13T,256,Excellent,Johannesburg,7999,Available
+PH-1012,Samsung Galaxy A34,Samsung,Galaxy A34,128,Good,Pretoria,3899,Sold
+PH-1013,Apple iPhone 13,Apple,iPhone 13,256,Excellent,Cape Town,9499,Available
+PH-1014,Huawei Nova 9,Huawei,Nova 9,128,Good,Johannesburg,,Available
+PH-1015,Samsung Galaxy S23,Samsung,Galaxy S23,1024,Excellent,Pretoria,16500,Available
+PH-1016,Apple iPhone SE,Apple,iPhone SE,64,Good,Durban,3250,Available
+PH-1017,Nokia C32,Nokia,C32,64,Excellent,Cape Town,1650,Available
+PH-1018,Samsung Galaxy A14,Samsung,Galaxy A14,128,Fair,Johannesburg,1999,Available
+PH-1019,Apple iPhone 12,Apple,iPhone 12,128,Good,Pretoria,5999,Sold
+PH-1020,Xiaomi Redmi 12,Xiaomi,Redmi 12,128,Good,Durban,2299,Available

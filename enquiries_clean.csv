@@ -1,0 +1,27 @@
+enquiry_id,received,name,phone,city,listing_id,budget,marketing_consent,message,brand,model,status
+E500,2026-10-01,Thandi Mabuza,+27731113757,Pretoria,PH-1001,3000,True,Is it still available?,Apple,iPhone 13,Available
+E501,2026-04-10,Kyle Pillay,+27761481676,Johannesburg,PH-1008,4500,True,Will you take less?,Nokia,G21,Available
+E502,2026-10-07,Nomsa Zwane,+27791859595,Durban,PH-1015,5000,False,Any cracks on the screen?,Samsung,Galaxy S23,Available
+E503,2026-10-10,Andre Coetzee,+27812227514,Cape Town,PH-1002,7500,False,Any cracks on the screen?,Samsung,Galaxy S22,Available
+E504,2026-10-13,Lebo Sithole,+27822595433,pta,PH-1009,9000,False,Is it still available?,Samsung,Galaxy S21,Available
+E505,2026-10-16,Zaid Essop,+27832963352,JHB,PH-1016,12000,True,Can I see it this weekend?,Apple,iPhone SE,Available
+E506,2026-10-19,Refilwe Nkosi,+27843331271,Dbn,PH-1003,2500,True,Any cracks on the screen?,Xiaomi,Redmi Note 12,Sold
+E507,2026-10-22,Marco Rossi,+27603709190,CPT,PH-1010,,True,Any cracks on the screen?,Apple,iPhone 11,Available
+E508,2026-10-25,Palesa Mofokeng,+27714077109,PRETORIA ,PH-1017,15000,False,Any cracks on the screen?,Nokia,C32,Available
+E509,2026-10-28,Ethan Smith,+27724445028,Joburg,PH-1004,8000,False,Does it have a charger?,Apple,iPhone 12,Available
+E510,2026-10-03,Ayesha Khan,+27734812947,durban,PH-1011,3000,False,Any cracks on the screen?,Xiaomi,13T,Available
+E511,2026-10-06,Sizwe Mthembu,+27765180866,cape town,PH-1018,4500,True,Any cracks on the screen?,Samsung,Galaxy A14,Available
+E512,2026-10-09,Chantel Adams,+27795558785,Tshwane,PH-1005,5000,True,Does it have a charger?,Huawei,P30,Available
+E513,2026-12-10,Musa Shabalala,+27815926704,johannesburg,PH-1012,7500,True,Any cracks on the screen?,Samsung,Galaxy A34,Sold
+E514,2026-11-15,Yolanda Peters,+27826294623,eThekwini,PH-1019,9000,False,Does it have a charger?,Apple,iPhone 12,Sold
+E515,2026-11-18,Tshepo Radebe,+27836662542,Kaapstad,PH-1006,12000,False,Can I see it this weekend?,Samsung,Galaxy A54,Available
+E516,2026-11-21,Gugu Ngcobo,+27847030461,Pretoria,PH-1013,2500,False,Is it still available?,Apple,iPhone 13,Available
+E517,2026-11-24,Liam Botha,+27607408380,Johannesburg,PH-1020,6000,True,Any cracks on the screen?,Xiaomi,Redmi 12,Available
+E518,2026-11-27,Bianca Fourie,+27717776299,Durban,PH-1007,15000,True,Is it still available?,Apple,iPhone 14 Pro,Sold
+E519,2026-11-02,Kamo Letsoalo,+27728144218,Cape Town,PH-1014,,True,Is it still available?,Huawei,Nova 9,Available
+E520,2026-11-05,Nandi Cele,+27738512137,pta,PH-1001,3000,False,Will you take less?,Apple,iPhone 13,Available
+E521,2026-08-11,Hendrik Kruger,+27768880056,JHB,PH-1008,4500,False,Is it still available?,Nokia,G21,Available
+E522,2026-11-11,Mbali Hadebe,+27799257975,Dbn,PH-1015,5000,False,Does it have a charger?,Samsung,Galaxy S23,Available
+E523,2026-11-14,Rajesh Govender,+27819625894,CPT,PH-1002,7500,True,Is it still available?,Samsung,Galaxy S22,Available
+E524,2026-11-17,Keabetswe Moloi,+27829993813,PRETORIA ,PH-1009,9000,True,Does it have a charger?,Samsung,Galaxy S21,Available
+E525,2026-11-20,Sarah Jacobs,+27830361732,Joburg,PH-1016,12000,True,Will you take less?,Apple,iPhone SE,Available
